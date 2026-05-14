@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="role-selection-container">
+    <h2>Welcome to Unilytics</h2>
+    <p>Please select your role:</p>
+    <div class="role-selection">
+        <a href="{{ url_for('login', role='admin') }}">Admin</a>
+        <a href="{{ url_for('login', role='viewer') }}">Viewer</a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Admin Dashboard - Unilytics</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* Basic styles for layout, you can move to styles.css */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+        }
+        nav {
+            background-color: #004080;
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        nav h1 a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 600;
+        }
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        main {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .dashboard-summary {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 6px;
+            box-shadow: 0 0 5px #ccc;
+            margin-bottom: 2rem;
+        }
+        .actions {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .action-card {
+            background: white;
+            padding: 1rem;
+            flex: 1;
+            border-radius: 6px;
+            box-shadow: 0 0 5px #ccc;
+            text-align: center;
+        }
+        .action-card h3 {
+            margin-top: 0;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.5rem 1rem;
+            background-color: #004080;
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .btn:hover {
+            background-color: #0066cc;
+        }
+        .charts {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 6px;
+            box-shadow: 0 0 5px #ccc;
+        }
+        #chartMessage {
+            color: #d9534f;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            display: none;
+        }
+        @media (max-width: 768px) {
+            .actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h1><a href="{{ url_for('admin_dashboard') }}">Unilytics Admin</a></h1>
+        <div class="nav-links">
+            <a href="{{ url_for('admin_dashboard') }}">Dashboard</a>
+            <a href="{{ url_for('add_data') }}">Add Company/Investor/Founder</a>
+            
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </div>
+    </nav>
+    <main>
+        <section class="dashboard-summary">
+            <h2>Welcome, Admin!</h2>
+            <p>Manage all core data of Unilytics here. You can add new companies, investors, and founders, link them, and track funding rounds.</p>
+        </section>
+
+        <section class="actions">
+            <div class="action-card">
+                <h3>Add Entities</h3>
+                <p>Create new entries for companies, founders, and investors.</p>
+                <a href="{{ url_for('add_data') }}" class="btn">Add Now</a>
+            </div>
+           
+            </div>
+        </section>
+
+        <section class="charts">
+            <h2>Company Funding Overview</h2>
+
+            <div id="chartMessage">Chart data not available.</div>
+            <canvas id="fundingChart" width="600" height="400"></canvas>
+        </section>
+    </main>
+
+   
+
+
+</body>
+</html>

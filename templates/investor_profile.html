@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="investor-profile">
+    <h2 class="investor-title">Investor Profile: {{ investor.investor_name }}</h2>
+
+    <div class="investor-details">
+        <p><strong>Country:</strong> {{ country }}</p>
+    </div>
+
+    <div class="section">
+        <h3>Companies Invested In</h3>
+        <ul class="profile-list">
+            {% for company in companies %}
+                <li>
+                    <a href="{{ url_for('company_profile', company_id=company.company_id) }}">
+                        {{ company.company_name }}
+                    </a>
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <a href="{{ url_for('search_investor') }}" class="btn back-btn">← Back to Search</a>
+</div>
+{% endblock %}

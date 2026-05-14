@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="industry-profile">
+    <h2 class="industry-title">Industry Profile: {{ industry.industry_name }}</h2>
+    <h3 class="industry-title">Top performing company: {{ best_company.company_name }}</h3>
+    <h3 class="industry-title">Valuation: $ {{ valuation[0]|format_valuation }}</h3>
+
+
+    <div class="section">
+        <h3>Companies in this Industry</h3>
+        <ul class="profile-list">
+            {% for company in companies %}
+                <li>
+                    <a href="{{ url_for('company_profile', company_id=company.company_id) }}">{{ company.company_name }}</a>
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <a href="{{ url_for('search_industry') }}" class="btn back-btn">← Back to Search</a>
+</div>
+{% endblock %}

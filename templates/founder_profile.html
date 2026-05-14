@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="founder-profile">
+    <h2 class="founder-title">Founder Profile: {{ founder.full_name }}</h2>
+
+    <div class="founder-details">
+        <p><strong>Gender:</strong> {{ founder.gender }}</p>
+        <p><strong>Country:</strong> {{ country[0] }}</p>
+    </div>
+
+    <div class="section">
+        <h3>Companies</h3>
+        <ul class="profile-list">
+            {% for company in companies %}
+                <li><a href="{{ url_for('company_profile', company_id=company.company_id) }}">{{ company.company_name }}</a></li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <a href="{{ url_for('search_founder') }}" class="btn back-btn">← Back to Search</a>
+</div>
+{% endblock %}

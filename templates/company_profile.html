@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="company-profile">
+    <h2 class="company-title">Company Profile: {{ company[1] }}</h2>
+
+    <div class="company-details">
+        <p><strong>Founded Year:</strong> {{ company[2] }}</p>
+        <p><strong>Valuation:</strong> ${{ company[3] |format_valuation}}</p>
+        <p><strong>Industry:</strong> <a href="{{ url_for('industry_profile', industry_id=company.industry_id) }}">{{ industry.industry_name }}</a></p>
+    </div>
+
+    <div class="section">
+        <h3>Founders</h3>
+        <ul class="profile-list">
+            {% for founder in founders %}
+                <li><a href="{{ url_for('founder_profile', founder_id=founder.founder_id) }}">{{ founder.full_name }} ({{ founder.gender }})</a></li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="section">
+        <h3>Investors</h3>
+        <ul class="profile-list">
+            {% for investor in investors %}
+                <li><a href="{{ url_for('investor_profile', investor_id=investor.investor_id) }}">{{ investor.investor_name }}</a></li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="section">
+        <h3>Funding Rounds</h3>
+        <ul class="profile-list">
+            {% for round in funding_rounds %}
+                <li>Year: {{ round.round_year }}, Amount: ${{ round.amount |format_valuation }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <a href="{{ url_for('search_company') }}" class="btn back-btn">← Back to Search</a>
+</div>
+{% endblock %}

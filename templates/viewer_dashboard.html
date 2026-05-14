@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="dashboard-title">Viewer Dashboard</h2>
+
+<div class="dashboard">
+    <a href="{{ url_for('search_company') }}" class="card">Study a Company</a>
+    <a href="{{ url_for('search_industry') }}" class="card">Study an Industry</a>
+    <a href="{{ url_for('search_founder') }}" class="card">Study an Founder</a>
+    <a href="{{ url_for('search_investor') }}" class="card">Study an Investor</a>
+</div>
+{% endblock %}

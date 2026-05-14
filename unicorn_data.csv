@@ -1,0 +1,51 @@
+Company,Valuation,ValuationDate,Industry,Country,Founders
+SpaceX,350,December 2024[22],Aerospace,United States,Elon Musk
+OpenAI,300,March 2025[24],Artificial intelligence,United States,"Sam Altman, Greg Brockman, Ilya Sutskever"
+xAI,113,March 2025[25],Artificial Intelligence,United States,Elon Musk
+Stripe,91.5,February 2025 [26],Financial services,United States,Patrick and John Collison
+Databricks,62,December 2024 [27],Software,United States,Ali Ghodsi
+Anthropic,61.5,March 2025[28],Artificial Intelligence,United States,Dario Amodei
+Safe Superintelligence,32,April 2025[29],Artificial Intelligence,United States,"Ilya Sutskever, Daniel Gross, Daniel Levy"
+Epic Games,31.5,June 2022[13],Video games,United States,Tim Sweeney
+Anduril Industries,30.5,June 5[32],Defense technology,United States,Palmer Luckey
+Fanatics,27,June 2022[13],E-commerce,United States,"Alan Trager, Mitch Trager, Michael Rubin[33]"
+Chime,25,June 2022[13],Financial services,United States,Chris Britt and Ryan King
+Perplexity AI,18,March 2025 [34],Artificial Intelligence,United States,"Aravind Srinivas, Denis Yarats, Johnny Ho, Andy Konwinski"
+Miro,17.5,January 2022[36],Software,United States,Andrey Khusid
+Nature's Fynd,17,July 2021[37],Consumer packaged goods,United States,"Thomas Jonas, Mark Kozubal, Yuval Avniel, Rich Macur, Daniel Livny, Matthew Strongin"
+Discord,15,September 2021[40],Software,United States,"Jason Citron, Stanislav Vishnevsky"
+GoPuff,15,July 2021[41],E-commerce,United States,"Yakir Gola, Rafael Ilishayev"
+Scale AI,14,May 2024[42],Artificial intelligence,United States,"Alexandr Wang, Lucy Guo"
+Plaid,13.4,April 2021[44],Financial technology,United States,"Zach Perret, William Hockey"
+Grammarly,13,November 2021[45],Collaborative software,United States,"Alex Shevchenko, Max Lytvyn, and Dmytro Lider"
+Devoted Health,12.6,October 2021[48],Healthcare,United States,Todd Park
+Faire,12.4,November 2021[49],E-commerce,United States,Max Rhodes
+Brex,12.3,October 2021[50],Finance,United States,Henrique Dubugras and Pedro Franceschi
+Biosplice Therapeutics,12,April 2021[51],Health,United States,Osman Kibar
+GoodLeap,12,October 2021[52],Financial technology,United States,"Hayes Barnard, Jason Walker, Matt Dawson"
+Rippling,11.25,March 2023[56],Workforce management,United States,Parker Conrad
+Polygon Technology,10,February 2022[71],"Blockchain, Web3",India,
+Oyo,9.6,August 2021[76],Hospitality,India,Ritesh Agarwal
+Dream11,8,November 2021[94],Fantasy sports,India,"Harsh Jain, Bhavit Sheth"
+Netskope,7.5,July 2021[99],Computer security,India,"Sanjay Beri, Lebin Cheng, Ravi Ithal, Krishna Narayanaswamy"
+Razorpay,7.5,December 2021[100],Financial technology,India,"Harshil Mathur, Shashank Kumar"
+Ola Consumer,7.3,December 2021[102],Transportation,India,"Bhavish Aggarwal, Ankit Bhati"
+CRED,6.4,June 2022[112],Financial technology,India,Kunal Shah
+PharmEasy,5.6,October 2021[126],Health technology,India,Siddharth Shah
+Postman,5.6,August 2021[127],Software as a service,India,
+Swiggy,5.5,January 2022[128],Food delivery,India,"Nandan Reddy, Sriharsha Majety"
+PhonePe,5.5,December 2020[130],Financial technology,India,"Sameer Nigam, Rahul Chari"
+OfBusiness,5,December 2021[147],B2B e-commerce,India,"Bhuvan Gupta, Vasant Sridhar, Ruchi Kalra, Nitin Jain, Asish Mohapatra"
+Ola Electric,5,January 2022[148],Electric vehicles,India,Bhavish Aggarwal
+Pine Labs,5,February 2022[156],Financial technology,India,"Lokvir Kapoor, Rajul Garg, Tarun Upaday"
+Meesho,4.9,September 2021[157],E-commerce,India,"Vidit Aatrey, Sanjeev Barnwal"
+BrowserStack,4,June 2021[174],Software,India,"Ritesh Arora, Nakul Aggarwal"
+ShareChat,3.7,December 2021[190],Social network,India,"Ankush Sachdeva, Bhanu Pratap Singh, Farid Ahsan"
+Digit Insurance,3.5,July 2021[195],Insurance,India,Kamesh Goyal
+CARS24,3.3,December 2021[200],Marketplace,India,"Vikram Chopra, Mehul Agrawal, Gajendra Jangid and Ruchit Agarwal"
+Upstox,3.4,November 2021[206],Financial technology,India,"Ravi Kumar, Kavitha Subramanian, Shrini Viswanath"
+Unacademy,3.4,August 2021[207],Educational technology,India,Gaurav Munjal
+Eruditus,3.2,August 2021[217],Educational technology,India,
+Udaan,3.1,January 2021[221],B2B e-commerce,India,"Vaibhav Gupta, Amod Malviya, Sujeet Kumar"
+Groww,3,April 2021[233],Financial technology,India,"Lalit Keshre, Harsh Jain, Ishan Bansal, Neeraj Singh"
+BharatPe,2.8,August 2021[248],Financial technology,India,Ashneer Grover

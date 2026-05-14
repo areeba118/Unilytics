@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="search-page">
+    <h2 class="search-title">Search Industry</h2>
+
+    <form method="get" action="{{ url_for('search_industry') }}" class="search-form">
+        <input type="text" name="industry_name" placeholder="Enter industry name" required>
+        <button type="submit">Search</button>
+    </form>
+
+    {% if results %}
+        <h3 class="results-title">Results:</h3>
+        <ul class="search-results">
+            {% for row in results %}
+                <li>
+                    <a href="{{ url_for('industry_profile', industry_id=row.industry_id) }}">
+                        {{ row.industry_name }}
+                    </a>
+                </li>
+            {% endfor %}
+        </ul>
+    {% elif search_term %}
+        <p class="no-results">No results found for "<strong>{{ search_term }}</strong>".</p>
+    {% endif %}
+</div>
+{% endblock %}

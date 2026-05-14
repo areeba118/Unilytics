@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unilytics</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    
+    <div class="content">
+        <nav>
+    <h1><a href="{{ url_for('home') }}">Unilytics</a></h1>
+    <div class="nav-links">
+        {% if session.get('role') %}
+            {% if session['role'] == 'admin' %}
+                <a href="{{ url_for('admin_dashboard') }}">Dashboard</a>
+            {% elif session['role'] == 'viewer' %}
+                <a href="{{ url_for('viewer_dashboard') }}">Dashboard</a>
+            {% endif %}
+            <a href="{{ url_for('logout') }}" class="logout-link">Logout</a>
+        {% else %}
+            <a href="{{ url_for('login', role='viewer') }}">Login</a>
+            <a href="{{ url_for('signup', role='admin') }}">Signup</a>
+        {% endif %}
+    </div>
+</nav>
+
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

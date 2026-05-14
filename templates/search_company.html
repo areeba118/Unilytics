@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 style="text-align: center;">Search Company</h2>
+
+<div class="search-container">
+    <form method="get" action="{{ url_for('search_company') }}" class="search-form">
+        <input type="text" name="company_name" placeholder="Enter company name" required class="search-input">
+        <button type="submit" class="search-button">Search</button>
+    </form>
+</div>
+
+{% if results %}
+    <h3>Results:</h3>
+    {% for row in results %}
+        <p>
+            <strong>{{ row.company_name }}</strong> - {{ row.industry_name }}, {{ row.country_name }} (Founded: {{ row.founded_year }})
+            <a href="{{ url_for('company_profile', company_id=row.id) }}">View Profile</a>
+        </p>
+    {% endfor %}
+{% elif search_term %}
+    <p>No results found for "{{ search_term }}".</p>
+{% endif %}
+{% endblock %}

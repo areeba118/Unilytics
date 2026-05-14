@@ -1,0 +1,91 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Add Data</h2>
+
+<form method="post" class="form-select">
+    <label for="entity">Entity Type:</label>
+    <select name="entity" id="entity" onchange="this.form.submit()">
+        <option value="">--Select--</option>
+        <option value="Company" {% if entity == 'Company' %}selected{% endif %}>Company</option>
+        <option value="Founder" {% if entity == 'Founder' %}selected{% endif %}>Founder</option>
+        <option value="Investor" {% if entity == 'Investor' %}selected{% endif %}>Investor</option>
+        <option value="Link Investor to company" {% if entity == 'Link Investor to company' %}selected{% endif %}>Link Investor to company</option>
+        <option value="Link founder to company" {% if entity == 'Link founder to company' %}selected{% endif %}>Link founder to company</option>
+    </select>
+</form>
+
+<div class="form-container">
+{% if entity == 'Company' %}
+<form method="post">
+    <input type="hidden" name="entity" value="Company">
+    <input type="text" name="name" placeholder="Company Name" required>
+    <input type="number" name="year" placeholder="Founded Year">
+    <input type="number" step="0.01" name="valuation" placeholder="Valuation">
+    <select name="industry_id" required>
+        <option value="">Select Industry</option>
+        {% for industry in industri %}
+        <option value="{{ industry[0] }}">{{ industry[1] }}</option>
+        {% endfor %}
+    </select>
+    <select name="country_id" required>
+        <option value="">Select Country</option>
+        {% for country in countri %}
+        <option value="{{ country[0] }}">{{ country[1] }}</option>
+        {% endfor %}
+    </select>
+    <button type="submit">Add Company</button>
+</form>
+
+{% elif entity == 'Founder' %}
+<form method="post">
+    <input type="hidden" name="entity" value="Founder">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <select name="gender">
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+        <option value="Rather not say">Rather not say</option>
+    </select>
+    <select name="country_id">
+        <option value="">Select Country</option>
+        {% for country in countri %}
+        <option value="{{ country[0] }}">{{ country[1] }}</option>
+        {% endfor %}
+    </select>
+    <button type="submit">Add Founder</button>
+</form>
+
+{% elif entity == 'Investor' %}
+<form method="post">
+    <input type="hidden" name="entity" value="Investor">
+    <input type="text" name="name" placeholder="Investor Name" required>
+    <input type="text" name="type" placeholder="Type (e.g. VC, Angel)">
+    <select name="country_id" required>
+        <option value="">Select Country</option>
+        {% for country in countri %}
+        <option value="{{ country[0] }}">{{ country[1] }}</option>
+        {% endfor %}
+    </select>
+    <button type="submit">Add Investor</button>
+</form>
+
+{% elif entity == 'Link founder to company' %}
+<form method="post">
+    <input type="hidden" name="entity" value="Link founder to company">
+    <input type="text" name="Company ID" placeholder="Company ID" required>
+    <input type="text" name="Founder id" placeholder="Founder ID" required>
+    <button type="submit">Link</button>
+</form>
+
+{% elif entity == 'Link Investor to company' %}
+<form method="post">
+    <input type="hidden" name="entity" value="Link Investor to company">
+    <input type="text" name="Company ID" placeholder="Company ID" required>
+    <input type="text" name="Investor id" placeholder="Investor ID" required>
+    <input type="text" name="Investment Year" placeholder="Investment year" required>
+    <button type="submit">Link</button>
+</form>
+{% endif %}
+</div>
+{% endblock %}
